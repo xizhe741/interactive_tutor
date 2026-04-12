@@ -49,7 +49,7 @@ Phase 1: 现象驱动  →  Phase 2: 概念锚定  →  Phase 3: 监督总结  �
 | CUDA | `references/knowledge-bases/cuda/` | kernel, GPU, shared memory, thread |
 | 复分析 | `references/knowledge-bases/complex-analysis/` | 解析, 全纯, 留数, Laurent, Cauchy |
 | 测度论 | `references/knowledge-bases/measure-theory/` | σ-代数, 可测, Lebesgue |
-| 概率论 | `references/knowledge-bases/probability/` | 分布, 期望, 条件概率, 随机变量 |
+| 概率论 | `references/knowledge-bases/probability/` | 分布, 期望, 条件概率, 随机变量 | （若用户提到学习，则以durrett为主，若是为了对齐课程，准备考试，则以李贤平（Li）为主。）
 | 经典力学 | `references/knowledge-bases/classical-mechanics/` | Lagrangian, Hamilton, 辛, 正则变换, Noether, 作用量, 相空间, Poisson |
 
 知识库结构规范：
